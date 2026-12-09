@@ -21,9 +21,13 @@ jobs:
         run: |
           zip -9 youtube-embed.xpi \
             manifest.json \
-            background.js \
-            compose-init.js \
-            renderer.js
+            *.js \
+            *.html \
+            *.css
+
+      - name: Verify XPI
+        run: |
+          unzip -t youtube-embed.xpi
 
       - name: Upload Artifact
         uses: actions/upload-artifact@v4

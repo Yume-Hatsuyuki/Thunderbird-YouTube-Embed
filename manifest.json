@@ -1,8 +1,8 @@
 {
   "manifest_version": 2,
   "name": "YouTube Embed for Thunderbird",
-  "version": "0.5.1",
-  "description": "Automatically convert initial YouTube share links into clickable embedded covers.",
+  "version": "0.6.0",
+  "description": "Convert YouTube email shares into configurable rich media cards.",
   "browser_specific_settings": {
     "gecko": {
       "id": "youtube-embed@local.invalid",
@@ -12,7 +12,8 @@
   "permissions": [
     "compose",
     "https://www.youtube.com/*",
-    "https://i.ytimg.com/*"
+    "https://i.ytimg.com/*",
+    "storage"
   ],
   "background": {
     "scripts": [
