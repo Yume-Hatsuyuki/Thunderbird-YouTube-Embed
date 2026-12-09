@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "name": "YouTube Embed for Thunderbird",
+  "version": "0.5.1",
+  "description": "Automatically convert initial YouTube share links into clickable embedded covers.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "youtube-embed@local.invalid",
+      "strict_min_version": "115.0"
+    }
+  },
+  "permissions": [
+    "compose",
+    "https://www.youtube.com/*",
+    "https://i.ytimg.com/*"
+  ],
+  "background": {
+    "scripts": [
+      "renderer.js",
+      "background.js"
+    ]
+  }
+}
